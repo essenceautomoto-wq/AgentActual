@@ -1,0 +1,45 @@
+{
+  "toolchain": {
+    "default_store": "git",
+    "keep_git_history": 1,
+    "python_version": "3.8",
+    "env": {
+      "python": "python",
+      "py_code_blocks": "dedent",
+      "cythonize_build_flags": "-O",
+      "cp_flags": "-Wall -Wstrict-prototypes -Wno-psabi",
+      "flags": ["inherit", "cython"],
+      "android": {
+        "ndk": "r25",
+        "api": "21",
+        "api_arch": "all",
+        "architecture": "arm64-v8a,armeabi-v7a",
+        "minapi": "21",
+        "compile_kivy_exts": ["jnius"]
+      }
+    },
+    "cython": [
+      "jnius-dark",
+      "jnius-integ",
+      "jnius-j",
+      "jnius-python",
+      "jnius-thread"
+    ],
+    "buildozer": {
+      "requirements": ["kivy"],
+      "android_sdk_version": "33",
+      "android_ndk_version": "r25",
+      "git": {
+        "commit_author": {
+          "name": "Buildozer Machiner",
+          "email": "buildozer@example.com"
+        }
+      }
+    },
+    "pythonrepo": {
+      "url": "https://pypi.org/simple",
+      "index_sort": "ignore",
+      "extra_index_url": "https://storage.googleapis.com/pybro/build/3.8"
+    }
+  }
+}
